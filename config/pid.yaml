@@ -1,0 +1,7 @@
+yon_pid:
+  ros__parameters:
+    kp: 400.0
+    ki: 0.0
+    kd: 0.0
+    t0: 300.0
+    cikti_dosyasi: "sonuc_p.csv"
