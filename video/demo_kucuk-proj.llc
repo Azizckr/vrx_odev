@@ -1,0 +1,83 @@
+{
+  version: 2,
+  mediaFileName: 'demo_kucuk.mp4',
+  cutSegments: [
+    {
+      start: 0,
+      end: 13.006636771300448,
+      name: '',
+      selected: true,
+    },
+    {
+      start: 13.006636771300448,
+      name: '',
+      selected: true,
+    },
+    {
+      start: 16.406098654708522,
+      end: 97.84538116591929,
+      name: '',
+      selected: true,
+    },
+    {
+      start: 97.84538116591929,
+      name: '',
+      selected: true,
+    },
+    {
+      start: 106.880474,
+      end: 207.10922213311946,
+      name: '',
+      selected: true,
+    },
+    {
+      start: 207.10922213311946,
+      name: '',
+      selected: true,
+    },
+    {
+      start: 210.553378,
+      end: 216.55234701704035,
+      name: '',
+      selected: true,
+    },
+    {
+      start: 216.55234701704035,
+      name: '',
+      selected: true,
+    },
+    {
+      start: 220.472368,
+      end: 222.12452914798203,
+      name: '',
+      selected: true,
+    },
+    {
+      start: 222.12452914798203,
+      name: '',
+      selected: true,
+    },
+    {
+      start: 226.31666,
+      end: 234.71067264573992,
+      name: '',
+      selected: true,
+    },
+    {
+      start: 234.71067264573992,
+      name: '',
+      selected: true,
+    },
+    {
+      start: 237.546425,
+      end: 327.17514,
+      name: '',
+      selected: true,
+    },
+    {
+      start: 327.17514,
+      name: '',
+      selected: true,
+    },
+  ],
+}
