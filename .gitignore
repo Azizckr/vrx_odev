@@ -1,5 +1,7 @@
-__pycache__/
-*.py[cod]
 build/
 install/
 log/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
