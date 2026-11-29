@@ -26,6 +26,7 @@ setup(
         'console_scripts': [
             'klavye_teleop = vrx_odev.klavye_teleop:main',
             'yon_pid = vrx_odev.yon_pid:main',
+            'hedef_pid = vrx_odev.hedef_pid:main',
         ],
     },
 )
